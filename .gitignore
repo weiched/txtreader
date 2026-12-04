@@ -1,0 +1,23 @@
+# Xcode / SwiftPM
+.build/
+build/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+*.ipa
+
+# macOS
+.DS_Store
+._*
+
+# 日志与临时文件
+*.log
+*.swp
+*~
+
+# ZCode 工作区配置（不入库）
+.zcodeignore
+
+# 设计参考图（不入库）
+/reader.png
