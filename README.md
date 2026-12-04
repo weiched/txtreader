@@ -65,6 +65,17 @@
 
 > 鼠标：点击正文**左侧空白**上一页，**右侧空白**下一页；底部 ‹ › 按钮；沉浸模式下鼠标移到屏幕顶部唤出工具条。
 
+## 📥 下载安装
+
+从 [**Releases**](https://github.com/weiched/txtreader/releases) 下载最新 DMG，打开后将「阅读器」拖入「应用程序」即可。
+
+| 支持平台 | |
+|---|---|
+| 系统版本 | **macOS 14 (Sonoma) 及以上** |
+| 芯片架构 | **Apple Silicon (M 系列) 与 Intel**（通用二进制，单文件通用） |
+
+> 💡 应用为 ad-hoc 签名（未经过 Apple 公证），首次打开若被 Gatekeeper 拦截：**右键点击 App → 「打开」**，或在「系统设置 → 隐私与安全性」中点「仍要打开」。
+
 ## 📦 构建与运行
 
 要求：macOS 14+，Xcode 15 / Swift 5.10 工具链（`xcode-select --install` 即可，无需完整 Xcode 工程）。
